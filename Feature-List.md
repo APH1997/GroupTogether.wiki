@@ -1,3 +1,3 @@
 Full CRUD for:
--Groups
--Events
+* Groups
+* Events
